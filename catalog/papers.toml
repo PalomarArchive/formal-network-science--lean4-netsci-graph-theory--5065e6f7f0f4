@@ -1,8 +1,9 @@
-# The papers of this hub, one [[paper]] per repository to be, grouped by family: the structure of
-# graphs, connectivity and cuts, degree sequences and the counting of graphs. It has no families
-# yet: the maintainer chooses them with its first papers.
+# The papers of this hub, one [[paper]] per repository to be, grouped by family: degree sequences
+# and their realizations, paths, cuts and connectivity, the counting of graphs and graph invariants,
+# and core decompositions and dense subgraphs.
 #
-# Each formalization records the exact citation of its paper in its Phase 0, and corrects the entry
+# The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
+# formalization records the exact citation of its paper in its Phase 0, and corrects the entry
 # here.
 #
 # Fields of a paper:
@@ -30,3 +31,245 @@
 #   covered_by  what is already formalized, and where
 #   note        anything else
 #   starred     true for a starred paper, on the shorter route through the field
+
+[[family]]
+id = 1
+title = "Degree sequences and realizations"
+
+[[family]]
+id = 2
+title = "Paths, cuts and connectivity"
+
+[[family]]
+id = 3
+title = "Counting and graph invariants"
+
+[[family]]
+id = 4
+title = "Core decomposition and subgraph density"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Degree sequences and realizations
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "hakimi1962"
+family = 1
+order = 1
+authors = "Hakimi"
+year = "1962"
+title = "On Realizability of a Set of Integers as Degrees of the Vertices of a Linear Graph. I"
+url = "https://doi.org/10.1137/0110037"
+kind = "theory"
+root = "Hakimi1962"
+status = "todo"
+
+[[paper]]
+id = "erdos2017"
+family = 1
+order = 2
+authors = "Erdős, Hartke, van Iersel, Miklós"
+year = "2017"
+title = "Graph Realizations Constrained by Skeleton Graphs"
+url = "https://doi.org/10.37236/5459"
+kind = "theory"
+root = "Erdos2017"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Paths, cuts and connectivity
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "menger1927"
+family = 2
+order = 1
+authors = "Menger"
+year = "1927"
+title = "Zur allgemeinen Kurventheorie"
+url = "https://doi.org/10.4064/fm-10-1-96-115"
+kind = "theory"
+root = "Menger1927"
+status = "todo"
+
+[[paper]]
+id = "gomory1961"
+family = 2
+order = 2
+authors = "Gomory, Hu"
+year = "1961"
+title = "Multi-Terminal Network Flows"
+url = "https://doi.org/10.1137/0109047"
+kind = "theory+algorithm"
+root = "Gomory1961"
+status = "todo"
+
+[[paper]]
+id = "tarjan1972"
+family = 2
+order = 3
+authors = "Tarjan"
+year = "1972"
+title = "Depth-First Search and Linear Graph Algorithms"
+url = "https://doi.org/10.1137/0201010"
+kind = "theory+algorithm"
+root = "Tarjan1972"
+status = "todo"
+
+[[paper]]
+id = "nagamochi1992"
+family = 2
+order = 4
+authors = "Nagamochi, Ibaraki"
+year = "1992"
+title = "Computing Edge-Connectivity in Multigraphs and Capacitated Graphs"
+url = "https://doi.org/10.1137/0405004"
+kind = "theory+algorithm"
+root = "Nagamochi1992"
+status = "todo"
+
+[[paper]]
+id = "nagamochi1996"
+family = 2
+order = 5
+authors = "Nagamochi, Kameda"
+year = "1996"
+title = "Constructing cactus representation for all minimum cuts in an undirected network"
+url = "https://doi.org/10.15807/jorsj.39.135"
+kind = "theory+algorithm"
+root = "Nagamochi1996"
+status = "todo"
+
+[[paper]]
+id = "stoer1997"
+family = 2
+order = 6
+authors = "Stoer, Wagner"
+year = "1997"
+title = "A simple min-cut algorithm"
+url = "https://doi.org/10.1145/263867.263872"
+kind = "theory+algorithm"
+root = "Stoer1997"
+status = "todo"
+
+[[paper]]
+id = "henzinger2018"
+family = 2
+order = 7
+authors = "Henzinger, Noe, Schulz, Strash"
+year = "2018"
+title = "Practical Minimum Cut Algorithms"
+url = "https://doi.org/10.1145/3274662"
+kind = "theory+algorithm"
+root = "Henzinger2018"
+status = "todo"
+
+[[paper]]
+id = "henzinger2019"
+family = 2
+order = 8
+authors = "Henzinger, Noe, Schulz"
+year = "2019"
+title = "Shared-Memory Exact Minimum Cuts"
+url = "https://doi.org/10.1109/IPDPS.2019.00013"
+kind = "theory+algorithm"
+root = "Henzinger2019"
+status = "todo"
+note = "In the 2019 IEEE International Parallel and Distributed Processing Symposium (IPDPS 2019), pp. 13-22."
+
+[[paper]]
+id = "henzinger2020"
+family = 2
+order = 9
+authors = "Henzinger, Noe, Schulz, Strash"
+year = "2020"
+title = "Finding All Global Minimum Cuts in Practice"
+url = "https://doi.org/10.4230/LIPIcs.ESA.2020.59"
+kind = "theory+algorithm"
+root = "Henzinger2020"
+status = "todo"
+note = "In the 28th Annual European Symposium on Algorithms (ESA 2020), LIPIcs 173, 59."
+
+# ---------------------------------------------------------------------------------------------
+# 3. Counting and graph invariants
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "chaiken1982"
+family = 3
+order = 1
+authors = "Chaiken"
+year = "1982"
+title = "A Combinatorial Proof of the All Minors Matrix Tree Theorem"
+url = "https://doi.org/10.1137/0603033"
+kind = "theory"
+root = "Chaiken1982"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 4. Core decomposition and subgraph density
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "seidman1983"
+family = 4
+order = 1
+authors = "Seidman"
+year = "1983"
+title = "Network structure and minimum degree"
+url = "https://doi.org/10.1016/0378-8733(83)90028-X"
+kind = "theory"
+root = "Seidman1983"
+status = "todo"
+
+[[paper]]
+id = "goldberg1984"
+family = 4
+order = 2
+authors = "Goldberg"
+year = "1984"
+title = "Finding a Maximum Density Subgraph"
+url = "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf"
+kind = "theory+algorithm"
+root = "Goldberg1984"
+status = "todo"
+note = "Technical report UCB/CSD-84-171, Computer Science Division, University of California, Berkeley (1984)."
+
+[[paper]]
+id = "charikar2000"
+family = 4
+order = 3
+authors = "Charikar"
+year = "2000"
+title = "Greedy Approximation Algorithms for Finding Dense Components in a Graph"
+url = "https://doi.org/10.1007/3-540-44436-X_10"
+kind = "theory+algorithm"
+root = "Charikar2000"
+status = "todo"
+note = "In Approximation Algorithms for Combinatorial Optimization (APPROX 2000), Lecture Notes in Computer Science (2000), pp. 84-95."
+
+[[paper]]
+id = "batagelj2003"
+family = 4
+order = 4
+authors = "Batagelj, Zaveršnik"
+year = "2003"
+title = "An O(m) Algorithm for Cores Decomposition of Networks"
+url = "https://arxiv.org/abs/cs/0310049"
+kind = "theory+algorithm"
+root = "Batagelj2003"
+status = "todo"
+note = "A preprint, arXiv cs/0310049 (2003). Its journal version is Batagelj, Zaveršnik, Fast algorithms for determining (generalized) core groups in social networks, Advances in Data Analysis and Classification 5(2) (2011), 129-145, doi 10.1007/s11634-010-0079-y."
+
+[[paper]]
+id = "harb2022"
+family = 4
+order = 5
+authors = "Harb, Quanrud, Chekuri"
+year = "2022"
+title = "Faster and Scalable Algorithms for Densest Subgraph and Decomposition"
+url = "https://proceedings.neurips.cc/paper_files/paper/2022/hash/ac8fbba029dadca99d6b8c3f913d3ed6-Abstract-Conference.html"
+kind = "theory+algorithm"
+root = "Harb2022"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 35 (NeurIPS 2022), pp. 26966-26979."
