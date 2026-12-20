@@ -63,6 +63,7 @@ url = "https://doi.org/10.1137/0110037"
 kind = "theory"
 root = "Hakimi1962"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "erdos2017"
@@ -91,6 +92,7 @@ url = "https://doi.org/10.4064/fm-10-1-96-115"
 kind = "theory"
 root = "Menger1927"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "gomory1961"
@@ -151,6 +153,7 @@ url = "https://doi.org/10.1145/263867.263872"
 kind = "theory+algorithm"
 root = "Stoer1997"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "henzinger2018"
@@ -221,6 +224,7 @@ url = "https://doi.org/10.1016/0378-8733(83)90028-X"
 kind = "theory"
 root = "Seidman1983"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "goldberg1984"
