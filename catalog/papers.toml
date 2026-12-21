@@ -92,7 +92,7 @@ url = "https://doi.org/10.4064/fm-10-1-96-115"
 kind = "theory"
 root = "Menger1927"
 status = "formalized"
-commit = "2a804c3018d75fdb052cc6d403214abcfb714b17"
+commit = "af28b3371a6153f6556dc52f39c00984ba098e90"
 starred = true
 
 [[paper]]
