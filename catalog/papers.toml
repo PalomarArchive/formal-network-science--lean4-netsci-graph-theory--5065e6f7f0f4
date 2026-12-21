@@ -91,7 +91,8 @@ title = "Zur allgemeinen Kurventheorie"
 url = "https://doi.org/10.4064/fm-10-1-96-115"
 kind = "theory"
 root = "Menger1927"
-status = "in-progress"
+status = "formalized"
+commit = "2a804c3018d75fdb052cc6d403214abcfb714b17"
 starred = true
 
 [[paper]]

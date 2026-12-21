@@ -25,10 +25,10 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 2 | 0 | 0 | 0 | 2 |
-| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 9 | 0 | 1 | 0 | 8 |
+| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 9 | 1 | 0 | 0 | 8 |
 | [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 1 | 0 | 0 | 0 | 1 |
 | [4. Core decomposition and subgraph density](#4-core-decomposition-and-subgraph-density) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **17** | **0** | **1** | **0** | **16** |
+| **All** | **17** | **1** | **0** | **0** | **16** |
 
 <!-- END catalog:summary -->
 
@@ -54,7 +54,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 2. Paths, cuts and connectivity
 
-- [ ] ★ Menger (1927), [Zur allgemeinen Kurventheorie](https://doi.org/10.4064/fm-10-1-96-115), in progress
+- [x] ★ Menger (1927), [Zur allgemeinen Kurventheorie](https://doi.org/10.4064/fm-10-1-96-115): [lean4-menger1927](https://github.com/formal-network-science/lean4-menger1927)
 - [ ] Gomory, Hu (1961), [Multi-Terminal Network Flows](https://doi.org/10.1137/0109047)
 - [ ] Tarjan (1972), [Depth-First Search and Linear Graph Algorithms](https://doi.org/10.1137/0201010)
 - [ ] Nagamochi, Ibaraki (1992), [Computing Edge-Connectivity in Multigraphs and Capacitated Graphs](https://doi.org/10.1137/0405004)
